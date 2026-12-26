@@ -4,7 +4,7 @@ A live shop for fresh produce in Kampala, with a meal planner that turns a week 
 
 **Live site:** [marjozfarms.com](https://marjozfarms.com)
 **Status:** live
-**My role:** co-founder. I set the requirements, directed the AI builder and tested the result.
+**My role:** founder. I set the requirements, directed the AI builder and tested the result.
 
 ![Marjoz Farm home page](images/home.jpg)
 
